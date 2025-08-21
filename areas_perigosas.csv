@@ -1,0 +1,59 @@
+cidade,bairro,faixa_cep,risco,observacoes
+"São Paulo,Cidade Tiradentes,08400-000 a 08499-999,Alto,Zona Leste; alta criminalidade; muitas empresas não entregam diretamente."
+"São Paulo,Guaianases,08400-000 a 08499-999,Alto,Região com alta violência; restrição comum."
+São Paulo,Jardim Ângela,04920-000 a 04929-999,Alto,Um dos bairros mais violentos da capital.
+"São Paulo,Jardim São Luís,05830-000 a 05839-999,Médio,Zona Sul; histórico de violência; algumas empresas exigem coleta em ponto de apoio."
+"São Paulo,Capão Redondo,05850-000 a 05859-999,Alto,Zona Sul; região carente com alto risco de assalto."
+"São Paulo,Paraisópolis (Jardim Eliane),05672-000 a 05672-999,Alto,Área de favela; acesso restrito; sem entrega domiciliar direta."
+"São Paulo,Horto,02345-000 a 02345-999,Médio,Próximo à mata; risco de assalto."
+"São Paulo,Cidade Dutra,04810-000 a 04819-999,Médio,Zona Sul; áreas com alta incidência de roubos."
+"São Paulo,Brasilândia,02900-000 a 02999-999,Médio,Zona Norte; algumas áreas com alto risco; entregas muitas vezes feitas em pontos de apoio."
+"São Paulo,São Mateus,03900-000 a 03999-999,Alto,Zona Leste; alta violência; restrição parcial."
+"São Paulo,Cidade Líder,03810-000 a 03819-999,Alto,Próximo a áreas de favela; risco de assalto a motoboys."
+"São Paulo,Jardim Pantanal,03320-000 a 03329-999,Alto,Zona Leste; áreas alagadiças e de difícil acesso; risco de assalto."
+"São Paulo,Vila Nova Cachoeirinha,02340-000 a 02349-999,Alto,Zona Norte; região com alta violência."
+"São Paulo,Jardim Peri,02220-000 a 02229-999,Alto,Zona Norte; região com alto índice de criminalidade."
+"São Paulo,Jardim Aricanduva,03520-000 a 03529-999,Médio,Zona Leste; algumas transportadoras restringem entregas."
+"São Paulo,Jardim Damasceno,02280-000 a 02289-999,Alto,Zona Norte; região com histórico de violência."
+"São Paulo,Jardim Santa Rita de Cássia,03380-000 a 03389-999,Alto,Zona Leste; alto risco de assalto."
+São Paulo,Jardim Santa Terezinha,02390-000 a 02399-999,Médio,Restrição parcial por empresas.
+"São Paulo,Jardim das Camélias,08220-000 a 08229-999,Alto,Zona Leste; restrição em algumas transportadoras."
+"São Paulo,Jardim São Remo,08140-000 a 08149-999,Alto,Zona Leste; próximo a áreas perigosas."
+"São Paulo,Cidade Ademar,04730-000 a 04739-999,Alto,Zona Sul; alto risco."
+São Paulo,Jardim Miriam,04360-000 a 04369-999,Médio,Próximo a áreas perigosas.
+São Paulo,Jardim das Pedras,04370-000 a 04379-999,Médio,Região com histórico de assaltos.
+São Paulo,Vila Sônia,05710-000 a 05719-999,Médio,Próximo a áreas de risco.
+"São Paulo,Jardim São Bento,05840-000 a 05849-999,Médio,Zona Sul; restrição parcial."
+"Guarulhos,Pimentas,07080-000 a 07084-999,Alto,Zona Norte de Guarulhos; alta violência; muitas empresas não entregam diretamente."
+Guarulhos,Bom Clima,07060-000 a 07069-999,Alto,Região com alto índice de roubos.
+Guarulhos,Jardim Flor do Campo,07050-000 a 07059-999,Médio,Restrição parcial.
+Guarulhos,Jardim Rosana,07070-000 a 07079-999,Alto,Alto risco de assalto a motoboys.
+Guarulhos,Vila Augusta,07040-000 a 07049-999,Médio,Restrição em algumas áreas.
+"Guarulhos,Jardim São João,07030-000 a 07039-999,Alto,Próximo a favelas; risco de carga."
+Guarulhos,Jardim Paraíso,07020-000 a 07029-999,Alto,Região com histórico de violência.
+"São Bernardo do Campo,Diadema (áreas limítrofes),09900-000 a 09999-999,Alto,Diadema é uma das cidades mais perigosas do estado; alto risco de roubo de carga."
+São Bernardo do Campo,Jardim do Mar,09720-000 a 09729-999,Médio,Parte da região com restrição.
+São Bernardo do Campo,Vila Guaracy,09770-000 a 09779-999,Médio,Risco operacional.
+São Bernardo do Campo,Jardim Las Palmas,09750-000 a 09759-999,Médio,Próximo a áreas de conflito.
+Santo André,Jardim Santo André,09010-000 a 09019-999,Médio,Restrição parcial.
+Santo André,Vila Palmares,09150-000 a 09159-999,Alto,Alto risco de assalto.
+Santo André,Jardim Utinga,09040-000 a 09049-999,Médio,Próximo a áreas perigosas.
+"Campinas,Vila Campos Sales,13060-000 a 13069-999,Alto,Zona Leste; alta criminalidade."
+Campinas,Jardim São José,13030-000 a 13039-999,Alto,Restrição comum.
+Campinas,Vila Itapura,13040-000 a 13049-999,Médio,Próximo a favelas.
+Campinas,Jardim Nova Europa,13045-000 a 13049-999,Médio,Risco de roubo de carga.
+Campinas,Vila São José,13035-000 a 13039-999,Alto,Alto índice de violência.
+"São José dos Campos,Jardim das Indústrias,12235-000 a 12239-999,Alto,Próximo a favelas; risco de carga."
+São José dos Campos,Jardim Satélite,12230-000 a 12234-999,Médio,Restrição parcial.
+São José dos Campos,Conjunto Residencial Aquarius,12245-000 a 12249-999,Alto,Alto risco de assalto.
+"Sorocaba,Jardim Ipanema,18020-000 a 18029-999,Alto,Zona Oeste; alta violência."
+Sorocaba,Vila Haro,18045-000 a 18049-999,Alto,Restrição comum.
+Sorocaba,Jardim Santa Rosália,18035-000 a 18039-999,Médio,Próximo a áreas perigosas.
+Ribeirão Preto,Canadá,14095-000 a 14095-999,Alto,Região com histórico de violência.
+Ribeirão Preto,Jardim América,14020-000 a 14029-999,Médio,Restrição parcial.
+Ribeirão Preto,Vila Tibério,14015-000 a 14019-999,Alto,Alto risco.
+Santos,Jardim São Manoel,11085-000 a 11089-999,Alto,Região com alto índice de criminalidade.
+Santos,Vila Mathias,11055-000 a 11059-999,Médio,Restrição em áreas específicas.
+Mauá,Jardim Alvorada,09310-000 a 09319-999,Alto,Alto risco de assalto.
+Mauá,Vila Assis Brasil,09320-000 a 09329-999,Alto,Próximo a favelas.
+Diadema,Todas as regiões,09910-000 a 09999-999,Alto,Cidade com um dos maiores índices de roubo de carga do estado. Muitas transportadoras evitam entregas diretas.

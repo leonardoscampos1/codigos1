@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_fdc614a470dcd0b24fbba353dc110d27 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_fdc614a470dcd0b24fbba353dc110d27" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_fdc614a470dcd0b24fbba353dc110d27 = L.map(
+                "map_fdc614a470dcd0b24fbba353dc110d27",
+                {
+                    center: [-23.5505, -46.6333],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 11,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_52a46b7d3df139dc691f363f68ebc55e = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_52a46b7d3df139dc691f363f68ebc55e.addTo(map_fdc614a470dcd0b24fbba353dc110d27);
+        
+    
+            var circle_marker_eee3458f5ebeef89859048544105641c = L.circleMarker(
+                [-23.7125278, -46.7687195],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fdc614a470dcd0b24fbba353dc110d27);
+        
+    
+        var popup_c169825ea3c987a35f8114e62e4383bd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9a48b4b026c54c381ad720e983dd30bf = $(`<div id="html_9a48b4b026c54c381ad720e983dd30bf" style="width: 100.0%; height: 100.0%;">         <b>Cidade:</b> São Paulo<br>         <b>Bairro:</b> Jardim Ângela<br>         <b>Risco:</b> Alto<br>         <b>Observações:</b> Um dos bairros mais violentos da capital.         </div>`)[0];
+                popup_c169825ea3c987a35f8114e62e4383bd.setContent(html_9a48b4b026c54c381ad720e983dd30bf);
+            
+        
+
+        circle_marker_eee3458f5ebeef89859048544105641c.bindPopup(popup_c169825ea3c987a35f8114e62e4383bd)
+        ;
+
+        
+    
+    
+            var circle_marker_f1d244e7b1e3335d600f8464dc45dc37 = L.circleMarker(
+                [-23.8524554, -46.6963257],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fdc614a470dcd0b24fbba353dc110d27);
+        
+    
+        var popup_ef0dfe45db982dcbf7a5705ec1ce5df8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dc1a7051b84d9817030b7a25bedde80f = $(`<div id="html_dc1a7051b84d9817030b7a25bedde80f" style="width: 100.0%; height: 100.0%;">         <b>Cidade:</b> São Paulo<br>         <b>Bairro:</b> Jardim Santa Terezinha<br>         <b>Risco:</b> Médio<br>         <b>Observações:</b> Restrição parcial por empresas.         </div>`)[0];
+                popup_ef0dfe45db982dcbf7a5705ec1ce5df8.setContent(html_dc1a7051b84d9817030b7a25bedde80f);
+            
+        
+
+        circle_marker_f1d244e7b1e3335d600f8464dc45dc37.bindPopup(popup_ef0dfe45db982dcbf7a5705ec1ce5df8)
+        ;
+
+        
+    
+    
+            var circle_marker_2e6c6fceb335d349ab89055708db4468 = L.circleMarker(
+                [-23.6810039, -46.6396596],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fdc614a470dcd0b24fbba353dc110d27);
+        
+    
+        var popup_63337d33fcf5607fdbc6ec0f39ca735e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a79e7bb04ae79e31bd2ec6cba3ccbccc = $(`<div id="html_a79e7bb04ae79e31bd2ec6cba3ccbccc" style="width: 100.0%; height: 100.0%;">         <b>Cidade:</b> São Paulo<br>         <b>Bairro:</b> Jardim Miriam<br>         <b>Risco:</b> Médio<br>         <b>Observações:</b> Próximo a áreas perigosas.         </div>`)[0];
+                popup_63337d33fcf5607fdbc6ec0f39ca735e.setContent(html_a79e7bb04ae79e31bd2ec6cba3ccbccc);
+            
+        
+
+        circle_marker_2e6c6fceb335d349ab89055708db4468.bindPopup(popup_63337d33fcf5607fdbc6ec0f39ca735e)
+        ;
+
+        
+    
+    
+            var circle_marker_3588926f8a860479e541e58a599e6161 = L.circleMarker(
+                [-23.7790076, -46.6847563],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fdc614a470dcd0b24fbba353dc110d27);
+        
+    
+        var popup_c613c02813e2f27c6cfdef5844727d48 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e7c88efb947854c06cd057bbea7cd002 = $(`<div id="html_e7c88efb947854c06cd057bbea7cd002" style="width: 100.0%; height: 100.0%;">         <b>Cidade:</b> São Paulo<br>         <b>Bairro:</b> Jardim das Pedras<br>         <b>Risco:</b> Médio<br>         <b>Observações:</b> Região com histórico de assaltos.         </div>`)[0];
+                popup_c613c02813e2f27c6cfdef5844727d48.setContent(html_e7c88efb947854c06cd057bbea7cd002);
+            
+        
+
+        circle_marker_3588926f8a860479e541e58a599e6161.bindPopup(popup_c613c02813e2f27c6cfdef5844727d48)
+        ;
+
+        
+    
+    
+            var circle_marker_e414d32cd24704bd0701c99aabe3746d = L.circleMarker(
+                [-23.5986562, -46.7392935],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fdc614a470dcd0b24fbba353dc110d27);
+        
+    
+        var popup_182ae57b33e803a217312813bc5ca82a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7cf4027912050f3fd2755aea15686e10 = $(`<div id="html_7cf4027912050f3fd2755aea15686e10" style="width: 100.0%; height: 100.0%;">         <b>Cidade:</b> São Paulo<br>         <b>Bairro:</b> Vila Sônia<br>         <b>Risco:</b> Médio<br>         <b>Observações:</b> Próximo a áreas de risco.         </div>`)[0];
+                popup_182ae57b33e803a217312813bc5ca82a.setContent(html_7cf4027912050f3fd2755aea15686e10);
+            
+        
+
+        circle_marker_e414d32cd24704bd0701c99aabe3746d.bindPopup(popup_182ae57b33e803a217312813bc5ca82a)
+        ;
+
+        
+    
+    
+            var circle_marker_9d54d97c552644060a005386cdf77ca4 = L.circleMarker(
+                [-23.4505747, -46.5182087],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fdc614a470dcd0b24fbba353dc110d27);
+        
+    
+        var popup_55ef3c22709ef8c042761268d903d937 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f47781f91e8a0acbaecda59cce2bd97b = $(`<div id="html_f47781f91e8a0acbaecda59cce2bd97b" style="width: 100.0%; height: 100.0%;">         <b>Cidade:</b> Guarulhos<br>         <b>Bairro:</b> Bom Clima<br>         <b>Risco:</b> Alto<br>         <b>Observações:</b> Região com alto índice de roubos.         </div>`)[0];
+                popup_55ef3c22709ef8c042761268d903d937.setContent(html_f47781f91e8a0acbaecda59cce2bd97b);
+            
+        
+
+        circle_marker_9d54d97c552644060a005386cdf77ca4.bindPopup(popup_55ef3c22709ef8c042761268d903d937)
+        ;
+
+        
+    
+    
+            var circle_marker_c29625a0779a205bdd2c9be42c449c41 = L.circleMarker(
+                [-23.4783031, -46.541532],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fdc614a470dcd0b24fbba353dc110d27);
+        
+    
+        var popup_e45146f07a93fd02202e7a0adf8ec15f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_186ad2f681b4bdd1d7bbd291a0aded99 = $(`<div id="html_186ad2f681b4bdd1d7bbd291a0aded99" style="width: 100.0%; height: 100.0%;">         <b>Cidade:</b> Guarulhos<br>         <b>Bairro:</b> Vila Augusta<br>         <b>Risco:</b> Médio<br>         <b>Observações:</b> Restrição em algumas áreas.         </div>`)[0];
+                popup_e45146f07a93fd02202e7a0adf8ec15f.setContent(html_186ad2f681b4bdd1d7bbd291a0aded99);
+            
+        
+
+        circle_marker_c29625a0779a205bdd2c9be42c449c41.bindPopup(popup_e45146f07a93fd02202e7a0adf8ec15f)
+        ;
+
+        
+    
+    
+            var circle_marker_d61ff7a63544f502dda645fca57c4710 = L.circleMarker(
+                [-23.4174967, -46.5043353],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fdc614a470dcd0b24fbba353dc110d27);
+        
+    
+        var popup_557477381d80129d129135e66484bf1a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ab81c65a45ae9acf4a314a6b53c58595 = $(`<div id="html_ab81c65a45ae9acf4a314a6b53c58595" style="width: 100.0%; height: 100.0%;">         <b>Cidade:</b> Guarulhos<br>         <b>Bairro:</b> Jardim Paraíso<br>         <b>Risco:</b> Alto<br>         <b>Observações:</b> Região com histórico de violência.         </div>`)[0];
+                popup_557477381d80129d129135e66484bf1a.setContent(html_ab81c65a45ae9acf4a314a6b53c58595);
+            
+        
+
+        circle_marker_d61ff7a63544f502dda645fca57c4710.bindPopup(popup_557477381d80129d129135e66484bf1a)
+        ;
+
+        
+    
+    
+            var circle_marker_ef5424732c52db040756959aa1d66b30 = L.circleMarker(
+                [-23.691446, -46.5560154],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fdc614a470dcd0b24fbba353dc110d27);
+        
+    
+        var popup_40f9293097e1ceae90034f0e74f61b58 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1a4654811b58566b877b204f696ba2f9 = $(`<div id="html_1a4654811b58566b877b204f696ba2f9" style="width: 100.0%; height: 100.0%;">         <b>Cidade:</b> São Bernardo do Campo<br>         <b>Bairro:</b> Jardim do Mar<br>         <b>Risco:</b> Médio<br>         <b>Observações:</b> Parte da região com restrição.         </div>`)[0];
+                popup_40f9293097e1ceae90034f0e74f61b58.setContent(html_1a4654811b58566b877b204f696ba2f9);
+            
+        
+
+        circle_marker_ef5424732c52db040756959aa1d66b30.bindPopup(popup_40f9293097e1ceae90034f0e74f61b58)
+        ;
+
+        
+    
+    
+            var circle_marker_3e7f8c76011936c9f3f64c134c3df1c3 = L.circleMarker(
+                [-23.7583955, -46.6053208],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fdc614a470dcd0b24fbba353dc110d27);
+        
+    
+        var popup_a274496b5a5125e5beb0ab49bda61626 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_feaa06e867861941aaca6fef95b1e378 = $(`<div id="html_feaa06e867861941aaca6fef95b1e378" style="width: 100.0%; height: 100.0%;">         <b>Cidade:</b> São Bernardo do Campo<br>         <b>Bairro:</b> Jardim Las Palmas<br>         <b>Risco:</b> Médio<br>         <b>Observações:</b> Próximo a áreas de conflito.         </div>`)[0];
+                popup_a274496b5a5125e5beb0ab49bda61626.setContent(html_feaa06e867861941aaca6fef95b1e378);
+            
+        
+
+        circle_marker_3e7f8c76011936c9f3f64c134c3df1c3.bindPopup(popup_a274496b5a5125e5beb0ab49bda61626)
+        ;
+
+        
+    
+    
+            var circle_marker_00c5293bcd3dbf5760275e55ebc4d7d2 = L.circleMarker(
+                [-23.7065598, -46.5012009],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fdc614a470dcd0b24fbba353dc110d27);
+        
+    
+        var popup_15f9b8e4378bc4fc2e65dc0267c10146 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f00d3885a144325a1147d487336044fc = $(`<div id="html_f00d3885a144325a1147d487336044fc" style="width: 100.0%; height: 100.0%;">         <b>Cidade:</b> Santo André<br>         <b>Bairro:</b> Jardim Santo André<br>         <b>Risco:</b> Médio<br>         <b>Observações:</b> Restrição parcial.         </div>`)[0];
+                popup_15f9b8e4378bc4fc2e65dc0267c10146.setContent(html_f00d3885a144325a1147d487336044fc);
+            
+        
+
+        circle_marker_00c5293bcd3dbf5760275e55ebc4d7d2.bindPopup(popup_15f9b8e4378bc4fc2e65dc0267c10146)
+        ;
+
+        
+    
+    
+            var circle_marker_c56daa5e70c1fff7cdeee2acdf70f2d6 = L.circleMarker(
+                [-23.6497225, -46.5604301],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fdc614a470dcd0b24fbba353dc110d27);
+        
+    
+        var popup_decae61514dacfbb76f36b415a70fc5b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2c1f330cb59dd3716a1f2f9076c41b01 = $(`<div id="html_2c1f330cb59dd3716a1f2f9076c41b01" style="width: 100.0%; height: 100.0%;">         <b>Cidade:</b> Santo André<br>         <b>Bairro:</b> Vila Palmares<br>         <b>Risco:</b> Alto<br>         <b>Observações:</b> Alto risco de assalto.         </div>`)[0];
+                popup_decae61514dacfbb76f36b415a70fc5b.setContent(html_2c1f330cb59dd3716a1f2f9076c41b01);
+            
+        
+
+        circle_marker_c56daa5e70c1fff7cdeee2acdf70f2d6.bindPopup(popup_decae61514dacfbb76f36b415a70fc5b)
+        ;
+
+        
+    
+    
+            var circle_marker_ee8e7d3c8f6fca7c4d8457cc6e3f3d7a = L.circleMarker(
+                [-23.6186245, -46.52035],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fdc614a470dcd0b24fbba353dc110d27);
+        
+    
+        var popup_9e6758c628d536bf67e40db0f39be557 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_92c270806b8a14aa0ec5e451b36c420a = $(`<div id="html_92c270806b8a14aa0ec5e451b36c420a" style="width: 100.0%; height: 100.0%;">         <b>Cidade:</b> Santo André<br>         <b>Bairro:</b> Jardim Utinga<br>         <b>Risco:</b> Médio<br>         <b>Observações:</b> Próximo a áreas perigosas.         </div>`)[0];
+                popup_9e6758c628d536bf67e40db0f39be557.setContent(html_92c270806b8a14aa0ec5e451b36c420a);
+            
+        
+
+        circle_marker_ee8e7d3c8f6fca7c4d8457cc6e3f3d7a.bindPopup(popup_9e6758c628d536bf67e40db0f39be557)
+        ;
+
+        
+    
+    
+            var circle_marker_828179d6b77f54f0196acf7383adc91d = L.circleMarker(
+                [-22.7739501, -47.3485175],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fdc614a470dcd0b24fbba353dc110d27);
+        
+    
+        var popup_2109a58e4ffd984e776802d5472073d4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_63e221df6894f18bd687968d8f03c7c6 = $(`<div id="html_63e221df6894f18bd687968d8f03c7c6" style="width: 100.0%; height: 100.0%;">         <b>Cidade:</b> Campinas<br>         <b>Bairro:</b> Jardim São José<br>         <b>Risco:</b> Alto<br>         <b>Observações:</b> Restrição comum.         </div>`)[0];
+                popup_2109a58e4ffd984e776802d5472073d4.setContent(html_63e221df6894f18bd687968d8f03c7c6);
+            
+        
+
+        circle_marker_828179d6b77f54f0196acf7383adc91d.bindPopup(popup_2109a58e4ffd984e776802d5472073d4)
+        ;
+
+        
+    
+    
+            var circle_marker_bdc0736dca45e5bf680e1db75360d330 = L.circleMarker(
+                [-22.8949512, -47.0642763],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fdc614a470dcd0b24fbba353dc110d27);
+        
+    
+        var popup_ff61fcbe96d401b8f30860057ba99a25 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8b00e17ca664e871696404886bdcd402 = $(`<div id="html_8b00e17ca664e871696404886bdcd402" style="width: 100.0%; height: 100.0%;">         <b>Cidade:</b> Campinas<br>         <b>Bairro:</b> Vila Itapura<br>         <b>Risco:</b> Médio<br>         <b>Observações:</b> Próximo a favelas.         </div>`)[0];
+                popup_ff61fcbe96d401b8f30860057ba99a25.setContent(html_8b00e17ca664e871696404886bdcd402);
+            
+        
+
+        circle_marker_bdc0736dca45e5bf680e1db75360d330.bindPopup(popup_ff61fcbe96d401b8f30860057ba99a25)
+        ;
+
+        
+    
+    
+            var circle_marker_7e842d6fe413cefdfb3d2e93a977df27 = L.circleMarker(
+                [-22.9436706, -47.0596321],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fdc614a470dcd0b24fbba353dc110d27);
+        
+    
+        var popup_b65bf542d54d13d72f96e1087c6909e8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b37bb419262a88fea02c11a46f7232b2 = $(`<div id="html_b37bb419262a88fea02c11a46f7232b2" style="width: 100.0%; height: 100.0%;">         <b>Cidade:</b> Campinas<br>         <b>Bairro:</b> Jardim Nova Europa<br>         <b>Risco:</b> Médio<br>         <b>Observações:</b> Risco de roubo de carga.         </div>`)[0];
+                popup_b65bf542d54d13d72f96e1087c6909e8.setContent(html_b37bb419262a88fea02c11a46f7232b2);
+            
+        
+
+        circle_marker_7e842d6fe413cefdfb3d2e93a977df27.bindPopup(popup_b65bf542d54d13d72f96e1087c6909e8)
+        ;
+
+        
+    
+    
+            var circle_marker_7a003bb41330b79689cacf7dbeba8cb5 = L.circleMarker(
+                [-22.0609867, -46.9892215],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fdc614a470dcd0b24fbba353dc110d27);
+        
+    
+        var popup_464452f56b22f64a6d85a5d3029cb2b9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d6841f25924298e43969216088d89b89 = $(`<div id="html_d6841f25924298e43969216088d89b89" style="width: 100.0%; height: 100.0%;">         <b>Cidade:</b> Campinas<br>         <b>Bairro:</b> Vila São José<br>         <b>Risco:</b> Alto<br>         <b>Observações:</b> Alto índice de violência.         </div>`)[0];
+                popup_464452f56b22f64a6d85a5d3029cb2b9.setContent(html_d6841f25924298e43969216088d89b89);
+            
+        
+
+        circle_marker_7a003bb41330b79689cacf7dbeba8cb5.bindPopup(popup_464452f56b22f64a6d85a5d3029cb2b9)
+        ;
+
+        
+    
+    
+            var circle_marker_8e5a59fba201a4802ea576594cc4e620 = L.circleMarker(
+                [-23.2280912, -45.8867116],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fdc614a470dcd0b24fbba353dc110d27);
+        
+    
+        var popup_1e85f58f587c14194dcf1efc75074546 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f800b51064a638bf0c3b4aa5e5849487 = $(`<div id="html_f800b51064a638bf0c3b4aa5e5849487" style="width: 100.0%; height: 100.0%;">         <b>Cidade:</b> São José dos Campos<br>         <b>Bairro:</b> Jardim Satélite<br>         <b>Risco:</b> Médio<br>         <b>Observações:</b> Restrição parcial.         </div>`)[0];
+                popup_1e85f58f587c14194dcf1efc75074546.setContent(html_f800b51064a638bf0c3b4aa5e5849487);
+            
+        
+
+        circle_marker_8e5a59fba201a4802ea576594cc4e620.bindPopup(popup_1e85f58f587c14194dcf1efc75074546)
+        ;
+
+        
+    
+    
+            var circle_marker_e1de253202480d5193fee4d1536128cc = L.circleMarker(
+                [-23.5008383, -47.4337095],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fdc614a470dcd0b24fbba353dc110d27);
+        
+    
+        var popup_693792fe1fb0b826a879298f1ad2d282 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e1ea7dd4d2b2a3df38f003eef831a805 = $(`<div id="html_e1ea7dd4d2b2a3df38f003eef831a805" style="width: 100.0%; height: 100.0%;">         <b>Cidade:</b> Sorocaba<br>         <b>Bairro:</b> Vila Haro<br>         <b>Risco:</b> Alto<br>         <b>Observações:</b> Restrição comum.         </div>`)[0];
+                popup_693792fe1fb0b826a879298f1ad2d282.setContent(html_e1ea7dd4d2b2a3df38f003eef831a805);
+            
+        
+
+        circle_marker_e1de253202480d5193fee4d1536128cc.bindPopup(popup_693792fe1fb0b826a879298f1ad2d282)
+        ;
+
+        
+    
+    
+            var circle_marker_6c9f5623e9d938c106e18f5aea4696e9 = L.circleMarker(
+                [-23.4871504, -47.4460636],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fdc614a470dcd0b24fbba353dc110d27);
+        
+    
+        var popup_937aab24dbc9ce0392b50fdedd4fb893 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_af9d0966ef5c62d6b6ef9e3c99f5dbab = $(`<div id="html_af9d0966ef5c62d6b6ef9e3c99f5dbab" style="width: 100.0%; height: 100.0%;">         <b>Cidade:</b> Sorocaba<br>         <b>Bairro:</b> Jardim Santa Rosália<br>         <b>Risco:</b> Médio<br>         <b>Observações:</b> Próximo a áreas perigosas.         </div>`)[0];
+                popup_937aab24dbc9ce0392b50fdedd4fb893.setContent(html_af9d0966ef5c62d6b6ef9e3c99f5dbab);
+            
+        
+
+        circle_marker_6c9f5623e9d938c106e18f5aea4696e9.bindPopup(popup_937aab24dbc9ce0392b50fdedd4fb893)
+        ;
+
+        
+    
+    
+            var circle_marker_204aadbe3e4395d5ee8d6577cb0c4d54 = L.circleMarker(
+                [-21.1926885, -47.8048742],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fdc614a470dcd0b24fbba353dc110d27);
+        
+    
+        var popup_db5b6476112feec3360cb00ac5bfcc80 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8b4f39a8419553df15245bbe75bbceb5 = $(`<div id="html_8b4f39a8419553df15245bbe75bbceb5" style="width: 100.0%; height: 100.0%;">         <b>Cidade:</b> Ribeirão Preto<br>         <b>Bairro:</b> Jardim América<br>         <b>Risco:</b> Médio<br>         <b>Observações:</b> Restrição parcial.         </div>`)[0];
+                popup_db5b6476112feec3360cb00ac5bfcc80.setContent(html_8b4f39a8419553df15245bbe75bbceb5);
+            
+        
+
+        circle_marker_204aadbe3e4395d5ee8d6577cb0c4d54.bindPopup(popup_db5b6476112feec3360cb00ac5bfcc80)
+        ;
+
+        
+    
+    
+            var circle_marker_63a17c516bbbc091f5533a033f8f56bd = L.circleMarker(
+                [-21.1684241, -47.8255028],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fdc614a470dcd0b24fbba353dc110d27);
+        
+    
+        var popup_54e2e3328d64bf16c412ea99f51c67e5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b72c63ddb56af68307c984ddef739727 = $(`<div id="html_b72c63ddb56af68307c984ddef739727" style="width: 100.0%; height: 100.0%;">         <b>Cidade:</b> Ribeirão Preto<br>         <b>Bairro:</b> Vila Tibério<br>         <b>Risco:</b> Alto<br>         <b>Observações:</b> Alto risco.         </div>`)[0];
+                popup_54e2e3328d64bf16c412ea99f51c67e5.setContent(html_b72c63ddb56af68307c984ddef739727);
+            
+        
+
+        circle_marker_63a17c516bbbc091f5533a033f8f56bd.bindPopup(popup_54e2e3328d64bf16c412ea99f51c67e5)
+        ;
+
+        
+    
+    
+            var circle_marker_f846ab4526da647adac0ec40a9564d46 = L.circleMarker(
+                [-23.9305759, -46.380788],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fdc614a470dcd0b24fbba353dc110d27);
+        
+    
+        var popup_bde7a615e550a311fde9c140e46f4f02 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_44c10252789b42faf69281a2fba7da0c = $(`<div id="html_44c10252789b42faf69281a2fba7da0c" style="width: 100.0%; height: 100.0%;">         <b>Cidade:</b> Santos<br>         <b>Bairro:</b> Jardim São Manoel<br>         <b>Risco:</b> Alto<br>         <b>Observações:</b> Região com alto índice de criminalidade.         </div>`)[0];
+                popup_bde7a615e550a311fde9c140e46f4f02.setContent(html_44c10252789b42faf69281a2fba7da0c);
+            
+        
+
+        circle_marker_f846ab4526da647adac0ec40a9564d46.bindPopup(popup_bde7a615e550a311fde9c140e46f4f02)
+        ;
+
+        
+    
+    
+            var circle_marker_c3821adcc931b733762e4bf49b05b0ba = L.circleMarker(
+                [-23.9466469, -46.3260759],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fdc614a470dcd0b24fbba353dc110d27);
+        
+    
+        var popup_965f1842d4827364d54216273954a056 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b4d50d01c4364ce79ad068c8b292e7d9 = $(`<div id="html_b4d50d01c4364ce79ad068c8b292e7d9" style="width: 100.0%; height: 100.0%;">         <b>Cidade:</b> Santos<br>         <b>Bairro:</b> Vila Mathias<br>         <b>Risco:</b> Médio<br>         <b>Observações:</b> Restrição em áreas específicas.         </div>`)[0];
+                popup_965f1842d4827364d54216273954a056.setContent(html_b4d50d01c4364ce79ad068c8b292e7d9);
+            
+        
+
+        circle_marker_c3821adcc931b733762e4bf49b05b0ba.bindPopup(popup_965f1842d4827364d54216273954a056)
+        ;
+
+        
+    
+    
+            var circle_marker_99359a542900cb25b5eb098ba815e59a = L.circleMarker(
+                [-23.6769403, -46.4176027],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fdc614a470dcd0b24fbba353dc110d27);
+        
+    
+        var popup_33487b59d4a09f29946bd105504726c0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ffd45883f48f0a1c3887f222dae90ae2 = $(`<div id="html_ffd45883f48f0a1c3887f222dae90ae2" style="width: 100.0%; height: 100.0%;">         <b>Cidade:</b> Mauá<br>         <b>Bairro:</b> Jardim Alvorada<br>         <b>Risco:</b> Alto<br>         <b>Observações:</b> Alto risco de assalto.         </div>`)[0];
+                popup_33487b59d4a09f29946bd105504726c0.setContent(html_ffd45883f48f0a1c3887f222dae90ae2);
+            
+        
+
+        circle_marker_99359a542900cb25b5eb098ba815e59a.bindPopup(popup_33487b59d4a09f29946bd105504726c0)
+        ;
+
+        
+    
+    
+            var circle_marker_0b1bbb126c9c85fe69da6f9b1dee5bcb = L.circleMarker(
+                [-23.6818722, -46.4655555],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.2, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 8, "stroke": true, "weight": 3}
+            ).addTo(map_fdc614a470dcd0b24fbba353dc110d27);
+        
+    
+        var popup_20d896d2fac34c1a4219a095f4ddc273 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b5fec37786dbc074e92434d0a3d3dced = $(`<div id="html_b5fec37786dbc074e92434d0a3d3dced" style="width: 100.0%; height: 100.0%;">         <b>Cidade:</b> Mauá<br>         <b>Bairro:</b> Vila Assis Brasil<br>         <b>Risco:</b> Alto<br>         <b>Observações:</b> Próximo a favelas.         </div>`)[0];
+                popup_20d896d2fac34c1a4219a095f4ddc273.setContent(html_b5fec37786dbc074e92434d0a3d3dced);
+            
+        
+
+        circle_marker_0b1bbb126c9c85fe69da6f9b1dee5bcb.bindPopup(popup_20d896d2fac34c1a4219a095f4ddc273)
+        ;
+
+        
+    
+</script>
+</html>
